@@ -1,0 +1,3 @@
+export const messageAssitence = (student) => {
+    return `📘 *Registro de Asistencia*\nEstimado(a) ${student.guardian_name},\nLe informamos que su menor hijo(a) *${student.first_name} ${student.last_name}* ha sido registrado como *PRESENTE* el día de hoy.\n🕒 *Hora de ingreso:* ${new Date().toLocaleTimeString("es-PE", { hour: '2-digit', minute: '2-digit' })}\nGracias por su atención.\n— *${student.short_name || "La institución educativa"}*`;
+}
